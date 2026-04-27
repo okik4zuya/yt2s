@@ -1,0 +1,9 @@
+.claude/
+build/
+dist/
+upx/
+venv/
+
+CLAUDE.md
+
+.env

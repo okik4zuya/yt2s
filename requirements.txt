@@ -1,0 +1,5 @@
+customtkinter==5.2.2
+openai==2.21.0
+python-dotenv==1.2.1
+youtube-transcript-api==1.2.4
+yt-dlp==2025.01.26
